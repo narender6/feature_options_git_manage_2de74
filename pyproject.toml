@@ -1,0 +1,10 @@
+[build-system]
+requires=['setuptools']
+build-backend='setuptools.build_meta'
+[project]
+name='feature_options_git_manage_2de74'
+version='0.1.0'
+py-modules=['feature_options_git_manage_2de74']
+dependencies=[]
+[tool.setuptools]
+py-modules=['feature_options_git_manage_2de74']
